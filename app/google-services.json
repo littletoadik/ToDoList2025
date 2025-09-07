@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "780213369347",
+    "firebase_url": "https://todolist2025-ffc69-default-rtdb.firebaseio.com",
+    "project_id": "todolist2025-ffc69",
+    "storage_bucket": "todolist2025-ffc69.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:780213369347:android:95ebb74518410928c26c36",
+        "android_client_info": {
+          "package_name": "com.example.todolist2025"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCL9w9-E6BPV0pYUemQy2o1Vqra8i5v2Ek"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
